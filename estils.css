@@ -1,0 +1,22 @@
+*{
+    font-family: 'Courier New', Courier, monospace;
+}
+
+header{
+    text-align: center;
+    background: rgb(red, green, blue);
+
+}
+h1{
+    color: blueviolet;
+}
+p{
+    font-weight: bold;
+    padding: 1em;
+    margin: 1em;
+    width: 70%;
+}
+.text{
+    color: cadetblue;
+    background: chartreuse;
+}
